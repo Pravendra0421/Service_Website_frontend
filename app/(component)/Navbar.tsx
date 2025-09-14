@@ -39,9 +39,9 @@ const Navbar = () => {
             }`}
           >
             <a href="#" className="text-4xl font-extrabold tracking-tight">
-              <span>Zen</span>
+              <span className="text-white">Zen</span>
               <span className="text-orange-500">v</span>
-              <span>ith</span>
+              <span className="text-white">ith</span>
             </a>
             <p className="text-xs font-bold text-gray-500 tracking-widest mt-1">
               INNOVATION • PASSION • DEDICATION
